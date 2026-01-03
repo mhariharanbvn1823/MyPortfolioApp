@@ -1,0 +1,7 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns="sap.m">
+<Dialog id="idDialog" >
+    <endButton>
+        <Button text="Add Button🍄" press="onEnd"></Button>
+    </endButton>
+</Dialog>
+</core:FragmentDefinition>

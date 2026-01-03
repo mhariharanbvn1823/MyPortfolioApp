@@ -1,0 +1,45 @@
+<core:FragmentDefinition xmlns:form="sap.ui.layout.form" id="idIam" xmlns:core="sap.ui.core"       
+                         xmlns="sap.m"
+                         xmlns:f="sap.f">
+    <Dialog id="idtictac" contentHeight="25rem" contentWidth="10rem" 
+            title="Tic-Tac-Toe Game 🎯">
+    <subHeader>
+        <Bar>
+        <contentRight>
+            <Button icon="sap-icon://refresh" width="100px" type="Success"
+                    text="Reset" press="onReset"> 
+            </Button>
+        </contentRight>
+        </Bar>
+    </subHeader>
+    <content>
+
+        <f:GridContainer id="idGrid" items ="{page1>/tic_tac}" >
+            <f:layout>
+                <f:GridContainerSettings  columns="3">
+                </f:GridContainerSettings>
+            </f:layout>
+            <f:items>
+
+            <Image src="{page1>currimage}" height="80px" press="imagePress">
+            <layoutData>
+				<f:GridContainerItemLayoutData rows="{page1>row}" columns="{page1>col}" />
+			</layoutData>   
+            </Image>
+            </f:items>
+        </f:GridContainer>
+        <form:SimpleForm >
+                <Label text="Your Score"></Label>
+        <Text text="{page1>/ticTac/user}"></Text>
+
+        <Label text="Computer Score"></Label>
+        <Text text="{page1>/ticTac/computer}"></Text>
+        
+        </form:SimpleForm>
+
+    </content>
+    <endButton>
+        <Button text="Close Me" press="onEnd"></Button>
+    </endButton>
+    </Dialog>
+</core:FragmentDefinition>

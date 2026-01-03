@@ -1,0 +1,83 @@
+{
+    
+    "sap.app" : {
+        "id": "schneider.mm.products",       
+        "type" : "application",
+        "applicationVersion": {
+			"version": "1.0.0"
+		}
+    },
+
+    "sap.ui5": {
+        "models": {
+            "" :{
+                "type": "sap.ui.model.json.JSONModel",
+                "uri": "models/fruits.json"
+            },
+
+            "page1" :{
+                "type": "sap.ui.model.json.JSONModel",
+                "uri": "models/page1.json"
+            }
+                },
+        
+        "rootView" : {
+            "id" : "idAppView",
+            "viewName": "schneider.mm.products.view.App",
+            "type":"XML"
+        },
+        "routing" : {
+            "config" : {
+                "viewPath" : "schneider.mm.products.view",  
+                "type" : "View",
+                "viewType" :"XML",
+                "controlId" : "idAppCon",
+                "routerClass" :"sap.f.routing.Router",
+                
+                "transition" : "slide"
+            },
+            "routes":[ 
+                {
+                    "name" : "initialPage",
+                    "pattern" :"",
+                    "target" : ["master","detail"]
+                    
+                },
+                {
+                    "name" : "detailSection",
+                    "pattern" : "fruits/{id}/{layout}",
+                    "target" : ["master","empty","detail"]
+                    
+                }
+            ],
+            "targets":{
+                "master" : {
+                    "id" : "idView1",
+                    "viewName" : "View1",
+                    "controlAggregation" : "beginColumnPages"
+               
+                },
+                "detail" : {
+                    "id" : "idView2",
+                    "viewName" : "View2",
+                    "controlAggregation" : "midColumnPages"
+         
+                },
+                "empty":{
+                    "id":"idEmpty",
+                    "viewName":"Empty",
+                    "controlAggregation" : "midColumnPages"
+    
+                }
+            }
+            
+        }
+
+    }
+
+}
+
+
+
+
+

@@ -1,0 +1,29 @@
+<html>
+    <head>  
+        <script id = "sap-ui-bootsrap"
+                src = "https://ui5.sap.com/resources/sap-ui-core.js"
+             
+             
+                data-sap-ui-theme = "sap_fiori_3_dark"
+                data-sap-ui-libs = "sap.m,sap.f"
+                data-sap-ui-xx-bindingSyntax="complex"
+                data-sap-ui-resourceroots = '
+                {
+                    "schneider.mm.products" : "./"
+                }'>
+
+        </script>
+        <script>    
+            var oComponents = new sap.ui.core.ComponentContainer({
+                name : "schneider.mm.products"
+            });
+            oComponents.placeAt("idBody");
+        //   src="https://sapui5.hana.ondemand.com/resources/sap-ui-core.js"    
+        </script>
+
+
+    </head>
+    <body class="sapUiBody"> 
+        <div id = "idBody"></div>   
+    </body>
+</html>

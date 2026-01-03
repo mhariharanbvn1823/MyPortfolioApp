@@ -1,0 +1,26 @@
+<mvc:View xmlns:unified="sap.ui.unified" xmlns:mvc = "sap.ui.core.mvc"
+          xmlns ="sap.m"
+          controllerName = "schneider.mm.products.controller.Controller1"
+          xmlns:f = "sap.ui.layout.form"
+          xmlns:card = "sap.f.cards"
+          xmlns:flex = "sap.f">
+
+    <Page  showHeader="false">
+    <content>
+    <Carousel loop="true" height="60%" showPageIndicator="false">
+      <Image src="./utils/Image1_person.png" height="100%" width="100%" ></Image>
+      <Image src="./utils/Image2_UI5icon.png" height="100%" width="100%"></Image>
+    </Carousel>
+    <List id="idMyList"  items="{page1>/list}" >
+ 
+        <ActionListItem 
+                        text="{page1>text}" press="onPress">
+       <!--     <Button text="{page1>text}" icon="sap-icon://home" 
+                           width="100%" press="onPress"/>     -->
+          
+        </ActionListItem>
+   
+    </List>
+    </content>
+    </Page>
+</mvc:View>

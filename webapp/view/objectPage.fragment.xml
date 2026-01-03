@@ -1,0 +1,189 @@
+<core:FragmentDefinition xmlns:f="sap.f" xmlns:form="sap.ui.layout.form" xmlns:layout="sap.ui.layout" xmlns:core="sap.ui.core"
+                         xmlns ="sap.m"
+                         xmlns:uxap="sap.uxap"
+                         xmlns:commons="sap.suite.ui.commons"
+                         xmlns:chart ="sap.suite.ui.microchart">
+
+    <uxap:ObjectPageLayout sections="{page1>/aboutMe}"  beforeNavigate="letsPlay">
+        <uxap:headerTitle>
+            <uxap:ObjectPageDynamicHeaderTitle>
+                <uxap:content>
+                 <Title text="SAP Fiori Develper🧑‍💻"></Title>
+                 </uxap:content>
+            </uxap:ObjectPageDynamicHeaderTitle >
+           
+        </uxap:headerTitle>
+
+        <uxap:headerContent>
+            <f:GridContainer>
+                <f:layout>
+                    <f:GridContainerSettings  columns="12"
+                        />
+                </f:layout>
+
+                <f:items>
+                    <ObjectAttribute text = "Sales Fulfillment">
+                        <layoutData>
+                            <f:GridContainerItemLayoutData rows="2" columns="5" />
+                        </layoutData>
+                    </ObjectAttribute> 
+                    <Image src="./utils/portfolio_template_1.png"
+                        height="100%"
+                        width="80%">
+                         
+                        <layoutData>
+                            <f:GridContainerItemLayoutData rows="2" columns="4"/>
+                        </layoutData>
+                        
+                    </Image>
+                </f:items>
+            </f:GridContainer>
+               <!--     <layoutData>
+                        <FlexItemData minWidth="80%"></FlexItemData>
+                    </layoutData>   
+                    <ObjectAttribute text = "SAP Technical Consultant htis id check the widht of the box , "
+                    ></ObjectAttribute> 
+     
+        
+                        <Image src="./utils/portfolio_template_1.png"
+                            height="80%"
+                            width="80%"
+                            mode="Background"
+                              />
+              
+
+     
+            </HBox>  -->
+        </uxap:headerContent>
+
+        <uxap:ObjectPageSection  title="{page1>title}" anchorBarButtonColor="Critical"
+                                    >
+                <uxap:ObjectPageSubSection visible="{page1>subsection1}">
+                    <Text text="{page1>text}" maxLines="4" wrapping="true"></Text>
+                </uxap:ObjectPageSubSection>
+
+                <uxap:ObjectPageSubSection visible="{page1>subsection2}">
+                   <!-- <Button text="{page1>text}"></Button>  -->
+                   <IconTabBar >
+                   <items>
+                        <IconTabFilter icon="sap-icon://building" text="Schneider" content="{page1>iconTabContents}">
+                            <FormattedText htmlText="{page1>htmlText}"></FormattedText>
+                        </IconTabFilter>
+                        <IconTabFilter icon="sap-icon://building" text="ThinkBig" content="{page1>iconTabContents}">
+                            <FormattedText htmlText="{page1>htmlText}"></FormattedText>
+                        </IconTabFilter>
+                   </items>
+                   </IconTabBar>
+                </uxap:ObjectPageSubSection>
+                 <uxap:ObjectPageSubSection visible="{page1>subsection3}">
+                        <commons:Timeline showHeaderBar="false"
+                                            alignment="Bottom" 
+                                                showSearch="false"
+                                                textHeight="50px"
+                                                enableDoubleSided="true"
+                                                sort="false"
+                                                showSort="false"
+                                                showItemFilter="false"  
+                                                showTimeFilter="false"
+                                                axisOrientation="Horizontal">
+                        <commons:content>
+                            <commons:TimelineItem  icon="sap-icon://education" 
+                                                   dateTime="till 2016"      
+                                                   title="Higher Education" 
+                                                   text="Successfully completed the High Secondary school"></commons:TimelineItem>
+                            <commons:TimelineItem icon="sap-icon://study-leave" 
+                                                   dateTime="year 2016-2020"      
+                                                   title="Graduation" 
+                                                   text="Successfully completed my B.E in Mechanical Engineering in PSG College ,Coinbatore"></commons:TimelineItem>
+                            <commons:TimelineItem  icon="sap-icon://my-view" 
+                                                   dateTime=" year 2022-Present"      
+                                                   title="Professional Carrier" 
+                                                   text="Started my Career as SAP Technical Consultant"></commons:TimelineItem>
+                        </commons:content>
+                    </commons:Timeline>
+             </uxap:ObjectPageSubSection>
+             <uxap:ObjectPageSubSection visible="{page1>subsection7}" title="Projects" blocks="{page1>linkTexts}">
+                <GenericTile additionalTooltip="{page1>tooltipText}">
+                    <linkTileContents>
+                        <LinkTileContent iconSrc="sap-icon://course-book" 
+                                        linkText="{page1>linkText}" 
+                                        linkHref="{page1>linkRef}"  linkPress="openProjectApp"/>
+                    </linkTileContents>
+                </GenericTile>
+             </uxap:ObjectPageSubSection>
+
+             <uxap:ObjectPageSubSection visible="{page1>subsection4}" title="Hard Skills">
+                <VBox >
+                    <form:SimpleForm editable="true">
+                        <Label text = "Hard Skills" width="100px"></Label>
+                        <MultiInput  placeholder="Add your Skills " width="70%" tokens="{page1>HardSkills}" valueHelpRequest="onShowSkill">
+                            <tokens>
+                                <Token text="{page1>skill}"></Token>
+                            </tokens>
+                            
+                        </MultiInput>
+                    
+                    </form:SimpleForm>
+                   
+                </VBox>
+                </uxap:ObjectPageSubSection>
+                <uxap:ObjectPageSubSection visible="{page1>subsection5}" >
+                        <!-- <form:SimpleForm editable="true"> -->
+                        <HBox columnGap="10rem">
+                        <VBox>
+                        <Label text="English"  design="Bold"></Label>
+                        <chart:ComparisonMicroChart size="M" scale="%" class="sapUiSmallMargin">
+                            <chart:data>
+                                <chart:ComparisonMicroChartData	title="Read" displayValue="99" color="Good" />
+                                <chart:ComparisonMicroChartData	title="Write" value="95" color="Good"/>
+                                <chart:ComparisonMicroChartData	title="Fluent" value="90" color="Critical"/>
+                            </chart:data>
+                        </chart:ComparisonMicroChart>
+                        </VBox >
+                    <VBox >
+                    <Label text="Tamil"  design="Bold"></Label>
+                    <chart:ComparisonMicroChart size="M" scale="%" class="sapUiSmallMargin">
+                        <chart:data>
+                            <chart:ComparisonMicroChartData	title="Read" value="99" color="Good" />
+                            <chart:ComparisonMicroChartData	title="Write" value="95" color="Good"/>
+                            <chart:ComparisonMicroChartData	title="Fluent" value="90" color="Critical"/>
+                        </chart:data>
+	                 </chart:ComparisonMicroChart>
+                     </VBox>
+                     </HBox>
+                     <!-- </form:SimpleForm> -->
+              </uxap:ObjectPageSubSection >
+            <uxap:ObjectPageSubSection visible="{page1>subsection6}" title="Soft Skills">
+            <ScrollContainer width="40rem">
+                    <FlexBox  items="{page1>softSkills}" alignItems="Start"
+                         columnGap="3rem" displayInline="true">
+                    <!-- <GenericTile header="Adaptability" subheader="Team Adaptabilty" >
+                        <tileContent >
+                            <TileContent  footer="good">
+                                <NumericContent valueColor="Good" value="95 %" ></NumericContent>
+                            </TileContent>
+                        </tileContent>
+                    </GenericTile> -->
+                    
+                        <GenericTile header="{page1>header}" subheader="{page1>subheader}">
+                            <tileContent >
+                                <TileContent  footer="{page1>footer}">
+                                    <NumericContent valueColor="{page1>valueColor}" value="{page1>value}" ></NumericContent>
+                                </TileContent>
+                            </tileContent>
+                        </GenericTile>
+                    <!-- <GenericTile header="Adaptability" subheader="Team Adaptabilty" >
+                        <tileContent >
+                            <TileContent  footer="good">
+                                <NumericContent valueColor="Good" value="95 %" ></NumericContent>
+                            </TileContent>
+                        </tileContent>
+                    </GenericTile> -->
+                    </FlexBox>
+                </ScrollContainer>
+            </uxap:ObjectPageSubSection>
+        </uxap:ObjectPageSection>
+    </uxap:ObjectPageLayout>
+
+
+</core:FragmentDefinition>

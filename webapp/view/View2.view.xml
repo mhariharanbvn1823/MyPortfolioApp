@@ -1,0 +1,61 @@
+<mvc:View xmlns:vbm="sap.ui.vbm" xmlns:mvc = "sap.ui.core.mvc"
+          xmlns ="sap.m"
+          xmlns:f = "sap.f"
+          xmlns:semantic="sap.f.semantic"
+          xmlns:core = "sap.ui.core"
+          xmlns:layout="sap.ui.layout"
+          controllerName = "schneider.mm.products.controller.Controller2">
+
+ <!--   <semantic:SemanticPage class="sapUiResponsiveContentPadding"
+                           showFooter="true" >
+
+        <semantic:titleExpandedHeading>
+            <Title text="Hariharan M"
+                level="H1"></Title>
+        </semantic:titleExpandedHeading>
+        <semantic:titleSnappedHeading>  
+            <Title text="SAP Fiori Develper🧑‍💻"></Title>
+        </semantic:titleSnappedHeading>
+        <semantic:titleExpandedContent>
+            <Title text="Role - SAP Fiori Developer"
+                    level="H2"></Title>
+        </semantic:titleExpandedContent>
+        <semantic:headerContent class="sapUiTinyMargin">
+           
+            <HBox class="sapUiTinyMargin">
+                <VBox class="sapUiTinyMargin">
+                    <layoutData>
+                        <FlexItemData minWidth="80%"></FlexItemData>
+                    </layoutData>
+                    <ObjectAttribute text = "SAP Technical Consultant"
+                    ></ObjectAttribute>
+                </VBox>
+                <VBox class="sapUiTinyMargin">
+                    <layoutData>
+                        <FlexItemData maxHeight="100%"></FlexItemData>
+                    </layoutData>
+                    <items>
+                        <Avatar src="./utils/Avatar.jpg"
+                            badgeIcon = "sap-icon://edit"
+                              displaySize="XL"
+                        
+                              />
+                    </items>
+
+                </VBox>
+            </HBox>
+      
+        </semantic:headerContent >
+        <semantic:sendEmailAction>
+            <semantic:SendEmailAction press="onSendEmailPress"></semantic:SendEmailAction>
+        </semantic:sendEmailAction>
+        <semantic:messagesIndicator>
+			<semantic:MessagesIndicator />
+		</semantic:messagesIndicator>
+        <semantic:content class="sapUiTinyMargin,sapUiNoContentPadding" >             
+            <core:Fragment fragmentName="schneider.mm.products.view.objectPage" type="XML"/>
+        </semantic:content>
+
+    </semantic:SemanticPage>  -->
+    <core:Fragment fragmentName="schneider.mm.products.view.objectPage" type="XML"/>
+</mvc:View>

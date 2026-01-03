@@ -1,0 +1,576 @@
+{
+    "list":
+    [
+
+
+        {
+                "text" : "HOME",
+                "icon" : "sap-icon://home",
+                "width":"100%"
+            },
+
+
+        {
+                "text" : "ABOUT ME",
+                "icon" : "sap-icon://home",
+                "width":"100%"
+        },
+        
+        {
+                "text" : "SERVICE",
+                "icon" : "sap-icon://home",
+                "width":"100%"
+        },
+        
+        {
+                "text" : "RESUME",
+                "icon" : "sap-icon://home",
+                "width":"100%"
+        },
+        
+        {
+                "text" : "BLOG",
+                "icon" : "sap-icon://home",
+                "width":"100%"
+        },
+        {
+                "text" : "CONTACT",
+                "icon" : "sap-icon://home",
+                "width":"100%"
+        },
+        {
+                "text" : "Wanna Play with Me ⛹️ ?",
+                "icon" : "sap-icon://home",
+                "width":"100%"
+        }
+
+    ],
+
+    "addBtnSuggest":[
+        {
+            "suggest" : "button1"
+        }
+    ],
+
+    "tic_tac":[
+        {
+           "currimage" : "./utils/black_solid.png" ,
+           "row" : 1,
+           "col" : 1,
+           "chgimg" : {
+                "0" : "./utils/cross_imgage.png",
+                "1" : "./utils/white circle.jpg"
+           }
+        },
+
+        {
+            "currimage" :"./utils/black_solid.png",
+           "row" : 1,
+           "col" : 1,
+        "chgimg" : {
+                "0" : "./utils/cross_imgage.png",
+                "1" : "./utils/white circle.jpg"
+           }
+        },
+
+        {
+            "currimage" :"./utils/black_solid.png",
+           "row" : 1,
+           "col" : 1,
+           "chgimg" : {
+                "0" : "./utils/cross_imgage.png",
+                "1" : "./utils/white circle.jpg"
+           }
+        },
+                {
+            "currimage" :"./utils/black_solid.png",
+           "row" : 1,
+           "col" : 1,
+           "chgimg" : {
+                "0" : "./utils/cross_imgage.png",
+                "1" : "./utils/white circle.jpg"
+           }
+        },
+                {
+            "currimage" : "./utils/black_solid.png" ,
+           "row" : 1,
+           "col" : 1,
+           "chgimg" : {
+                "0" : "./utils/cross_imgage.png",
+                "1" : "./utils/white circle.jpg"
+           }
+        },
+
+        {
+            "currimage" :"./utils/black_solid.png",
+           "row" : 1,
+           "col" : 1,
+           "chgimg" : {
+                "0" : "./utils/cross_imgage.png",
+                "1" : "./utils/white circle.jpg"
+           }
+        },
+
+        {
+            "currimage" :"./utils/black_solid.png",
+           "row" : 1,
+           "col" : 1,
+           "chgimg" : {
+                "0" : "./utils/cross_imgage.png",
+                "1" : "./utils/white circle.jpg"
+           }
+        },
+                {
+           "currimage" :"./utils/black_solid.png",
+           "row" : 1,
+           "col" : 1,
+           "chgimg" : {
+                "0" : "./utils/cross_imgage.png",
+                "1" : "./utils/white circle.jpg"
+           }
+        },
+                        {
+            "currimage" :"./utils/black_solid.png",
+           "row" : 1,
+           "col" : 1,
+           "chgimg" : {
+                "0" : "./utils/cross_imgage.png",
+                "1" : "./utils/white circle.jpg"
+           }
+        }
+    ],
+
+    "pages" : 
+	[{
+
+		"page":
+		[	{
+				"header" : "Personal Details",
+				"block" : 
+				[
+					{
+						"label" : "name",
+						"type" : "text",
+						"value" : "Hariharan M"
+					},
+					{
+						"label" : "phone number",
+						"type" : "phone",
+						"value" : "+91 8825918648"
+					},
+					{
+						"label" : "Email ID",
+						"type" : "email",
+						"value" : "mhariharanbvn12@gmail.com"
+					}
+				]
+			},
+			{
+				"header" : "Personal Details",
+				"block" : 
+				[
+					{
+						"label" : "name",
+						"type" : "text",
+						"value" : "Hariharan M"
+					},
+					{
+						"label" : "phone number",
+						"type" : "phone",
+						"value" : "+91 8825918648"
+					},
+					{
+						"label" : "Email ID",
+						"type" : "email",
+						"value" : "mhariharanbvn12@gmail.com"
+					}
+				]
+			}	,
+						{
+				"header" : "Personal Details",
+				"block" : 
+				[
+					{
+						"label" : "name",
+						"type" : "text",
+						"value" : "Hariharan M"
+					},
+					{
+						"label" : "phone number",
+						"type" : "phone",
+						"value" : "+91 8825918648"
+					},
+					{
+						"label" : "Email ID",
+						"type" : "email",
+						"value" : "mhariharanbvn12@gmail.com"
+					}
+				]
+			}
+		]	
+
+	}],
+
+    "aboutMe" : 
+    [
+        {
+            "title" : "Short Intro",
+            "text" : "Hello, I am Hariharan, a SAP ABAP Developer from Southern India, dedicated to solve complex, real-world SAP challenges. With hands-on expertise in ECC and a strong focus on transitioning to Fiori/UI5, RAP. I actively contribute to enterprise solutions that drive efficiency and innovation.",
+            "htmlText": "<ul><li>First point</li><li>Second point</li><li>Third point</li></ul>",
+            "subsection1": true,
+            "subsection2": false,
+            "subsection3": false,
+            "subsection4": false,
+            "subsection5" : false,
+            "subsection6" : false,
+            "subsection7" : false,
+            "softSkills" : 
+            [   
+                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                }
+            ]
+        },
+        {
+            "title" : "Work Experience",
+            "text" : "super dooper",
+            "iconTabContents" : [
+                {
+                    "htmlText": "<ul><li>Worked on RICEF objects , for further details , please Click Resume Button in Front Page</li></ul>"
+                }
+            ],
+            "htmlText": "<ul><li>First point</li><li>Second point</li><li>Third point</li></ul>",
+             "subsection1": false,
+            "subsection2":true,
+            "subsection3": false,
+            "subsection4": false,
+            "subsection5" : false,
+            "subsection6" : false,
+            "subsection7" : false,
+                   "softSkills" : 
+            [   
+                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                }
+            ]
+        },
+        {
+            "title" : "Education",
+            "text" : "super dooper",
+            "htmlText": "<ul><li>First point</li><li>Second point</li><li>Third point</li></ul>",
+             "subsection1": false,
+            "subsection2":false,
+            "subsection3": true,
+            "subsection4": false,
+            "subsection5" : false,
+            "subsection6" : false,
+            "subsection7" : false,
+                   "softSkills" : 
+            [   
+                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                }
+            ]
+        },
+        {
+            "title" : "Projects",
+            "text" : "super dooper",
+            "iconTabContents" : [
+                {
+                    "htmlText": "<ul><li>First point</li><li>Second point</li><li>Third point</li></ul>",
+                    "htmlText": "<ul><li>First point</li><li>Second point</li><li>Third point</li></ul>",
+                    "htmlText": "<ul><li>First point</li><li>Second point</li><li>Third point</li></ul>"
+                }
+            ],
+            "htmlText": "<ul><li>First point</li><li>Second point</li><li>Third point</li></ul>",
+             "subsection1": false,
+            "subsection2":false,
+            "subsection3": false,
+            "subsection4": false,
+            "subsection5" : false,
+            "subsection6" : false,
+            "subsection7" : true,
+            "linkTexts" : 
+            [
+                {
+                    "linkText" : "FruitStore",
+                    "tooltipText" : "This is My Fruit Store App - build by SAPUI5 freestyle.Click this Text",
+                    "linkRef" : "https://sapui5.hana.ondemand.com/#/api/sap.m.LinkTileContent"
+                },
+                {
+                    "linkText": "ODAta App",
+                    "tooltipText" : "This is My Fruit Store App - build by SAPUI5 freestyle.Click this Text",
+                    "linkRef": "https://sapui5.hana.ondemand.com/#/api/sap.m.LinkTileContent"
+                }
+            ],
+                   "softSkills" : 
+            [   
+                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                }
+            ]
+        },
+        {
+            "title" : "Skill Set",
+            "text" : "super dooper",
+            "htmlText": "<ul><li>First point</li><li>Second point</li><li>Third point</li></ul>",
+            "HardSkills" : [
+                {
+                    "skill" : "HTML"
+                },
+                {
+                    "skill" : "CSS"
+                },
+                {
+                    "skill" : "SAP UI5"
+                },
+                {
+                    "skill" : "Reports"
+                },
+                                {
+                    "skill" : "BADI"
+                },
+                {
+                    "skill" : "IDOC"
+                },
+                {
+                    "skill" : "Fiori Elements"
+                }
+            ],
+             "subsection1": false,
+            "subsection2":false,
+            "subsection3": false,
+            "subsection4": true,
+            "subsection5" : false,
+            "subsection6" : true,
+            "subsection7" : false,
+                   "softSkills" : 
+            [   
+                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Problem-Solving",
+                "subheader":"Analytical thinking",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"97 %"
+                },
+                                {
+                "header" :"Time Management",
+                "subheader":"Task Planning",
+                "footer":"very good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Continuous Learning",
+                "subheader":"Curiosity to learn New things",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                }
+            ]
+        },
+        {
+            "title" : "Languages Known",
+            "text" : "super dooper",
+            "htmlText": "<ul><li>First point</li><li>Second point</li><li>Third point</li></ul>",
+             "subsection1": false,
+            "subsection2":false,
+            "subsection3": false,
+            "subsection4": false,
+            "subsection5" : true,
+            "subsection6" : false,
+            "subsection7" : false,
+                   "softSkills" : 
+            [   
+                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                },
+                                {
+                "header" :"Adaptabilty",
+                "subheader":"Team Adaptabilty",
+                "footer":"good",
+                "valueColor":"Good",
+                "value" :"95 %"
+                }
+            ]
+        }
+    ],
+
+    "ticTac":
+    {
+        "computer" : "0",
+        "user"     : "0"
+    },
+
+    "emptyView" :
+    {
+        "showPDF" : false,
+        "showMSG" : false
+    },
+
+    "skillF4Help" : 
+    [
+        {
+            "label" : "HTML",
+            "value" : "FrontEnd Technology"
+        },
+                {
+            "label" : "CSS",
+            "value" : "FrontEnd Technology"
+        },
+                {
+            "label" : "ABAP",
+            "value" : "BackEnd Technology"
+        },
+                {
+            "label" : "CDS View",
+            "value" : "BackEnd Technology"
+        },
+                {
+            "label" : "RAP",
+            "value" : "BackEnd Technology"
+        },
+                {
+            "label" : "CAP",
+            "value" : "BackEnd Technology"
+        },
+                        {
+            "label" : "Fiori",
+            "value" : "FrontEnd Technology"
+        },
+                                {
+            "label" : "LSMW/BDC",
+            "value" : "BackEnd Technology"
+        },
+                                {
+            "label" : "Odata",
+            "value" : "BackEnd Services"
+        }
+    ]
+    
+}

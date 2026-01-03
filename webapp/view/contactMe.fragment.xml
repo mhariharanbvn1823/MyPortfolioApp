@@ -1,0 +1,56 @@
+<core:FragmentDefinition xmlns:form="sap.ui.layout.form" xmlns:layout="sap.ui.layout" xmlns:core="sap.ui.core"
+                         xmlns ="sap.m"
+                         xmlns:uxap="sap.uxap">
+    <Dialog contentHeight="60%" contentWidth="60%" >
+    
+    <customHeader>
+        <Bar >
+            <contentLeft>
+                <Text text="Let's Connect !!!"></Text>
+            </contentLeft>
+            <contentRight>
+                <Button icon="sap-icon://decline" type="Reject" press="closeContact"></Button>
+            </contentRight>
+        </Bar>
+    </customHeader>
+    <content >
+        <HBox fitContainer="true" columnGap="100px" justifyContent="Center" height="180px" width="700px">
+            <form:SimpleForm title="Connect Me on " editable="true" 
+                        backgroundDesign="Solid">
+        
+                <Label text="Email"></Label>
+                <Link icon="sap-icon://email" text="Email"></Link>
+                <Label text="Phone"></Label>
+                <Link text="+91 8825918648" icon = "sap-icon://call" press="callDevelper"></Link>
+            </form:SimpleForm>
+            <form:SimpleForm title="Follow Me on "  editable="true" >
+        
+                <Label text="Facebook"></Label>
+                <Link text="FaceBook" icon="sap-icon://iphone"></Link>
+                <Label text="LinkedIn"></Label>
+                <Link text="LinkedIn" icon="sap-icon://marketing-campaign"></Link>
+            </form:SimpleForm>
+        </HBox>
+        <form:SimpleForm id="idSform" editable="true" >
+      
+            <Label text="Name"></Label>
+            <Input id="idSname" placeholder="Enter Your Name...." width="50%"></Input>
+            <Label text="Email"></Label>
+            <Input id="idSmail" type="Email" placeholder="Enter Your Email...." width="50%"></Input>
+            <Label text="Message"></Label>
+            <Input id="idSmsg" placeholder="Leave Your Message...." width="100%"></Input>
+        </form:SimpleForm>
+    </content>
+    <footer>
+
+        <Toolbar >
+        <content>
+            <ToolbarSpacer />
+            <Button icon="sap-icon://paper-plane" text="Send Mail" press="onSendMail"></Button>
+        </content>
+        </Toolbar>
+    </footer>
+    </Dialog>
+
+
+</core:FragmentDefinition>

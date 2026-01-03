@@ -1,0 +1,15 @@
+<mvc:View xmlns:mvc = "sap.ui.core.mvc" 
+        xmlns = "sap.m"
+        controllerName = "schneider.mm.products.controller.Controller1">
+    <Page >
+        <content>
+            <IllustratedMessage
+			title="Not Found"
+			illustrationType="sapIllus-PageNotFound"
+			enableDefaultTitleAndDescription="false" visible="{page1>/emptyView/showMSG}"/>
+            <PDFViewer source="./utils/ABAP RESUME HARI.pdf"
+                     isTrustedSource="true"
+                    visible="{page1>/emptyView/showPDF}"></PDFViewer>
+        </content>
+    </Page>
+</mvc:View>
